@@ -1,1 +1,1 @@
-Welcome to the skin.aeon.nox.5.images.master wiki!
+Welcome to the Aeon Nox for OpenPHT wiki.
