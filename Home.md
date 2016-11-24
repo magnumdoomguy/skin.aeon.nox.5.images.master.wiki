@@ -1,4 +1,4 @@
-This is the image master for Aeon Nox skin for OpenPHT
+This is a partial image store for Aeon Nox skin for OpenPHT
 
 please see this git for the actual skin.
 
